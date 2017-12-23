@@ -1,4 +1,4 @@
-# Basics
+### Basics
 - [[Home]]
 - [[Axiverse Whitepaper]]
 - [[Design Rationale]]
