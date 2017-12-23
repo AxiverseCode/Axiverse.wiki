@@ -1,5 +1,5 @@
-Basics
-- Home
-- Whitepaper
-- Design Rationale
-- Faq
+# Basics
+- [[Home]]
+- [[Axiverse Whitepaper]]
+- [[Design Rationale]]
+- [[FAQ]]
