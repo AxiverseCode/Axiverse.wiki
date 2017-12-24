@@ -1,5 +1,6 @@
 ### Basics
 - [[Home]]
+- [[Contributing]]
 - [[Axiverse Whitepaper]]
 - [[Design Rationale]]
 - [[FAQ]]
