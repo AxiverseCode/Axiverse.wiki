@@ -1,0 +1,2 @@
+### Why C# and DirectX 12
+These platforms are chosen for ease of development but still targeting a cutting edge system. The ideas on how to build the rendering engine are the most important parts of development and cross-platform concerns are usually not applicable until a game has been well established, at which point, adding that support or porting the code to a higher performance system can be worth the added development time.
