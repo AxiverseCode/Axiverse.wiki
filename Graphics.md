@@ -15,3 +15,21 @@ During the initial phase of the pipelines, we allow them to collect the data whi
 
 ### Passes
 The actually render calls are rendered in passes. Here, pipelines are executed in order with passes run sequentially within each pipeline. The pass takes the data collected and generates the commands and data which will be passed to the device. More complex pipelines may have several different passes which perform separate steps to render the pipeline. The most obvious use of this is for deferred rendering which first renders geometry data and material into several different buffers and then composites them and applies lighting, SSAO, and other effects to the scene, minimizing overdraw for complex shaders.
+
+## Geometry Pipelines
+This is a more detailed documentation about geometry pipelines such as the forward pipeline and the deferred pipeline.
+
+In the collection phase, we make heavy use of the spatial index of the scene. In particularly we want to extract all models within the view frustum and any lights which can affect models within the view frustum. For space simulation, we have the added complexity in that there is potentially infinite view range which means that large objects in the distance should be rendered. Objects are culled by their view significance as well.
+
+For deferred
+
+Deferred Render Buffers:
+
+- Color / Emissive
+- Normal / Depth
+
+## Further Reading
+- [Physically-based rendering, and you can too.](https://www.marmoset.co/posts/physically-based-rendering-and-you-can-too/)
+- [View frustum culling](http://www.lighthouse3d.com/tutorials/view-frustum-culling/)
+- [Starcraft II: effects & techniques](https://developer.amd.com/wordpress/media/2013/01/Chapter05-Filion-StarCraftII.pdf)
+- [PBR deferred rendering](http://www.hiagodesena.com/pbr-deferred-renderer.html)
