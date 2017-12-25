@@ -21,7 +21,7 @@
 - [[Physics]]
 
 ### Compute
-- [[Job Scheduling]]
+- [[Scheduling]]
 - [[Dependency Injection]]
 
 ### Networking
@@ -31,3 +31,4 @@
 ### Tools and Pipelines
 - [[Build]]
 - [[Assets]]
+- [[Editor]]
