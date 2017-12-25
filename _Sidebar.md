@@ -5,7 +5,7 @@
 - [[Design Rationale]]
 - [[FAQ]]
 
-### Human Computer Interface
+### Interface
 - [[Graphics]]
 - [[Audio]]
 - [[Input]]
