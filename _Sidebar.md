@@ -22,9 +22,12 @@
 
 ### Compute
 - [[Job Scheduling]]
+- [[Dependency Injection]]
 
 ### Networking
 - [[Synchronization]]
 - [[Prediction and Reconciliation]]
 
 ### Tools and Pipelines
+- [[Build]]
+- [[Assets]]
