@@ -5,8 +5,9 @@ Welcome to the Axiverse Engine wiki!
 - [[Code Style]]
 - [[FAQ]]
 
-## Navigation
-
+### Projects
 - Axiverse
+- Axiverse.Computing
+- Axiverse.Mathematics
 - Axiverse.Interface
 - Axiverse.Simulation
