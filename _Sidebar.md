@@ -27,4 +27,4 @@
 - [[Synchronization]]
 - [[Prediction and Reconciliation]]
 
-### Server
+### Tools and Pipelines
