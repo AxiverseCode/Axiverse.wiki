@@ -7,6 +7,9 @@ The renderer is the primary interface with hardware. It handles the setup of the
 For each frame, we execute a similar set of commands to render the frame. We abstract each set of similar commands into a pipeline which can take a set of resource, entities, or other collection of objects and set up the necessary state and issue the commands necessary to draw them. Between the pipelines, we pass the primary render target to be rendered to as well as optional other resources or render targets for more complex operations such as deferred rendering.
 
 - [[Resource Pipeline]]
+  - Reloads any resources which will be used but has been purged from the cache as a last resort operation.
+  - Uploads textures, geometry, and other data from upload buffers to GPU buffers.
+  - Creates mip-maps for textures which have been loaded using compute shaders.
 - [[Forward Pipeline]]
 - [[Interface Pipeline]]
 
@@ -21,12 +24,27 @@ This is a more detailed documentation about geometry pipelines such as the forwa
 
 In the collection phase, we make heavy use of the spatial index of the scene. In particularly we want to extract all models within the view frustum and any lights which can affect models within the view frustum. For space simulation, we have the added complexity in that there is potentially infinite view range which means that large objects in the distance should be rendered. Objects are culled by their view significance as well.
 
-For deferred
+Forward Rendering Passes:
 
-Deferred Render Buffers:
+- Shadow Map Generation
+- Cube Map Generation
+- Opaque Geometry
+- Transparent Geometry
+- Screen Space Effects
+
+Deferred Rendering Buffers:
 
 - Color / Emissive
 - Normal / Depth
+
+Deferred Passes:
+
+- Opaque Geometry
+- Shadow Map Generation
+- Cube Map Generation
+- Compositing
+- Transparent Geometry
+- Screen Space Effects
 
 ## Further Reading
 - [Physically-based rendering, and you can too.](https://www.marmoset.co/posts/physically-based-rendering-and-you-can-too/)
