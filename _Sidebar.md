@@ -22,4 +22,4 @@
 
 ### Networking
 - [[Synchronization]]
-- [[Prediction & Reconciliation]]
+- [[Prediction and Reconciliation]]
