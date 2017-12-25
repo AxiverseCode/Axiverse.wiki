@@ -7,6 +7,8 @@
 
 ### Client
 - [[Graphics]]
+- [[Audio]]
+- [[Input]]
 - [[User Interface]]
 - [[Resource Management]]
 - [[Models]]
@@ -19,3 +21,5 @@
 - [[Physics]]
 
 ### Networking
+- [[Synchronization]]
+- [[Prediction & Reconciliation]]
