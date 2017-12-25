@@ -5,7 +5,7 @@
 - [[Design Rationale]]
 - [[FAQ]]
 
-### Client
+### Human Computer Interface
 - [[Graphics]]
 - [[Audio]]
 - [[Input]]
@@ -20,6 +20,11 @@
 - [[Spatial Index]]
 - [[Physics]]
 
+### Compute
+- [[Job Scheduling]]
+
 ### Networking
 - [[Synchronization]]
 - [[Prediction and Reconciliation]]
+
+### Server
