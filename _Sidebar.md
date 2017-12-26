@@ -4,6 +4,7 @@
 - [[Axiverse Whitepaper]]
 - [[Design Rationale]]
 - [[FAQ]]
+- [[Further Reading]]
 
 ### Interface
 - [[Graphics]]
