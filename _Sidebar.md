@@ -5,6 +5,7 @@
 - [[Design Rationale]]
 - [[FAQ]]
 - [[Further Reading]]
+- [[Tasks]]
 
 ### Interface
 - [[Graphics]]
