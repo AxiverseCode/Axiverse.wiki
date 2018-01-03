@@ -6,8 +6,8 @@ Welcome to the Axiverse Engine wiki!
 - [[FAQ]]
 
 ### Projects
-- Axiverse
-- Axiverse.Computing
-- Axiverse.Mathematics
-- Axiverse.Interface
-- Axiverse.Simulation
+- [[Axiverse]]
+- [[Axiverse.Computing]]
+- [[Axiverse.Mathematics]]
+- [[Axiverse.Interface]]
+- [[Axiverse.Simulation]]
