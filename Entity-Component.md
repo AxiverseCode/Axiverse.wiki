@@ -10,3 +10,5 @@ In ECS, the components do not perform significant functions themselves. Instead,
 - Predictive Modeling & Resolution
 - Network Synchronization
 - Path Planning
+
+In order to simulate, we do a map reduce, working from large scale tasks to small scale tasks. Then we fold up and perform any conflict resolution if there are states which are incompatible. We allow a margin of error either by computation time or accuracy as needed by the simulation.
