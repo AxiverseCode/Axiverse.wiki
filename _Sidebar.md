@@ -1,3 +1,5 @@
+- [Discord](https://discord.gg/dEwzpPe)
+
 ### Basics
 - [[Home]]
 - [[Contributing]]
