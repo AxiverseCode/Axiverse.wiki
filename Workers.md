@@ -1,0 +1,1 @@
+Workers are server agnostic code which can take in messages on a single component and transform the state of that component.
