@@ -27,8 +27,19 @@ For each frame, we execute a similar set of commands to render the frame. We abs
   - Uploads textures, geometry, and other data from upload buffers to GPU buffers.
   - Creates mip-maps for textures which have been loaded using compute shaders.
 - [[Shadow Pipeline]]
+  - Iterates through all relevant shadow casters.
+  - Renders a depth map of all simplified shadow geometry in the view of the shadow caster.
+  - Changes the depth map into a usable resource and binds it to the shadow caster.
 - [[Forward Pipeline]]
+  - Iterates through all visible entities.
+  - Extracts renderable data from those entities.
+  - Groups renderables by mesh.
+  - Sets the shader state and renders opaque geometry front to back (preferably).
+  - Sets the shader state and renders transparent geometry back to front.
 - [[Interface Pipeline]]
+  - Iterates through each control and request a draw be done.
+  - Some controls may draw to a buffer and only update dirty areas.
+  - Then render the buffer if needed.
 
 ### Collection
 During the initial phase of the pipelines, we allow them to collect the data which they need. For rendering pipelines, this generally means getting all the entities which are visible to be drawn and extracting any necessary material and geometry data. In addition, if frame specific data needs to be computed such as transformation matrices for animation keyframes, they can be done in this stage as well. All the collection is done before any of the passes are executed.
