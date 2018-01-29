@@ -1,10 +1,6 @@
-The graphics engine is currently built on top of DirectX 12 via [Sharp DX](https://github.com/sharpdx/SharpDX) with inspiration from [Xenko](https://git.xenko.com/xenko/Xenko-Runtime). Initially, we won't worry about abstraction of the rendering engine, although this is a possibility later on to be 
+The graphics engine is currently built on top of DirectX 12 via [Sharp DX](https://github.com/sharpdx/SharpDX) with inspiration from [Xenko](https://git.xenko.com/xenko/Xenko-Runtime). Initially, we won't worry about supporting other APIs in our abstraction later.
 
-## Renderer
-The renderer is the primary interface with hardware. It handles the setup of the graphics device and the render targets. All resources created are linked to the renderer. In addition the renderer manages changes in system state such as recreating resources or resizing the render targets.
-
-## Pipelines
-For each frame, we execute a similar set of commands to render the frame. We abstract each set of similar commands into a pipeline which can take a set of resource, entities, or other collection of objects and set up the necessary state and issue the commands necessary to draw them. Between the pipelines, we pass the primary render target to be rendered to as well as optional other resources or render targets for more complex operations such as deferred rendering.
+## Rendering
 
 **Standard Procedure**
 1. Update & query spatial index
@@ -18,6 +14,12 @@ For each frame, we execute a similar set of commands to render the frame. We abs
     1. Generate command lists
 1. Sequential execution of command lists on primary thread
 1. Release unused buffers to pool and perform clean up
+
+## Renderer (Graphics Device)
+The renderer is the primary interface with hardware. It handles the setup of the graphics device and the render targets. All resources created are linked to the renderer. In addition the renderer manages changes in system state such as recreating resources or resizing the render targets.
+
+## Pipelines
+For each frame, we execute a similar set of commands to render the frame. We abstract each set of similar commands into a pipeline which can take a set of resource, entities, or other collection of objects and set up the necessary state and issue the commands necessary to draw them. Between the pipelines, we pass the primary render target to be rendered to as well as optional other resources or render targets for more complex operations such as deferred rendering.
 
 **Pipelines**
 - [[Resource Pipeline]]
