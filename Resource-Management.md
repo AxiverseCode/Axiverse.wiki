@@ -1,3 +1,5 @@
+The resource system within the engine had two chief components. The virtual file system gives us access to read streams of binary information for different sources. The resource cache, in conjunction with the loaders that are registered to it, takes a URI of a resource and creates an in memory representation of it. In the case of graphics resources, hardware representations will be made and queued to upload to the GPU. These resources can choose keep or dispose their RAM representations depending if the engine will need to use it. It will store the URI of the resource and can choose to load it from the binary stream again if necessary.
+
 ## Virtual File System
 The resources within the engine are all loaded from a central [virtual file system (VFS)](https://en.wikipedia.org/wiki/Virtual_file_system). This allows data to be loaded different sources or a common source in a uniform manner. This also allows us to develop the game using resources in the local file system while running a deployed game reading resources from a package or archive file. In addition, different data source can be mounted on different subdirectories within the VFS.
 
