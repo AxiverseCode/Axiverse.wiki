@@ -11,11 +11,11 @@ For each frame, we execute a similar set of commands to render the frame. We abs
 1. Visibility culling with frustum
 1. Extract renderables from visible set
 1. Pass that set to different pipelines
-  1. If the pipeline is interested in the renderable, they can cache it.
+    1. If the pipeline is interested in the renderable, they can cache it.
 1. Iterate through the pipelines
-  1. Generate any frame data (such as animation transforms)
-  1. Fill constant buffers, utilizing buffers from the pool
-  1. Generate command lists
+    1. Generate any frame data (such as animation transforms)
+    1. Fill constant buffers, utilizing buffers from the pool
+    1. Generate command lists
 1. Sequential execution of command lists on primary thread
 1. Release unused buffers to pool and perform clean up
 
