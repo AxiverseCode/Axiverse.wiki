@@ -26,6 +26,7 @@ For each frame, we execute a similar set of commands to render the frame. We abs
   - Reloads any resources which will be used but has been purged from the cache as a last resort operation.
   - Uploads textures, geometry, and other data from upload buffers to GPU buffers.
   - Creates mip-maps for textures which have been loaded using compute shaders.
+- [[Shadow Pipeline]]
 - [[Forward Pipeline]]
 - [[Interface Pipeline]]
 
