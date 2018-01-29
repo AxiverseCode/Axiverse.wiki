@@ -6,6 +6,20 @@ The renderer is the primary interface with hardware. It handles the setup of the
 ## Pipelines
 For each frame, we execute a similar set of commands to render the frame. We abstract each set of similar commands into a pipeline which can take a set of resource, entities, or other collection of objects and set up the necessary state and issue the commands necessary to draw them. Between the pipelines, we pass the primary render target to be rendered to as well as optional other resources or render targets for more complex operations such as deferred rendering.
 
+**Standard Procedure**
+1. Update & query spatial index
+1. Visibility culling with frustum
+1. Extract renderables from visible set
+1. Pass that set to different pipelines
+  1. If the pipeline is interested in the renderable, they can cache it.
+1. Iterate through the pipelines
+  1. Generate any frame data (such as animation transforms)
+  1. Fill constant buffers, utilizing buffers from the pool
+  1. Generate command lists
+1. Sequential execution of command lists on primary thread
+1. Release unused buffers to pool and perform clean up
+
+**Pipelines**
 - [[Resource Pipeline]]
   - Reloads any resources which will be used but has been purged from the cache as a last resort operation.
   - Uploads textures, geometry, and other data from upload buffers to GPU buffers.
