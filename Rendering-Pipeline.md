@@ -17,3 +17,4 @@ Rendering planets may require special shaders and we would have to figure out ho
 ## References
 https://docs.aws.amazon.com/lumberyard/latest/userguide/graphics-concepts.html
 http://docs.cryengine.com/display/SDKDOC2/Physically+Based+Shading+-+Debugging
+https://www.resetera.com/threads/zelda-breath-of-the-wild-the-technical-analysis.8197/
