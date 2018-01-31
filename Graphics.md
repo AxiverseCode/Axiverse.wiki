@@ -79,3 +79,7 @@ Deferred Passes:
 - [View frustum culling](http://www.lighthouse3d.com/tutorials/view-frustum-culling/)
 - [Starcraft II: effects & techniques](https://developer.amd.com/wordpress/media/2013/01/Chapter05-Filion-StarCraftII.pdf)
 - [PBR deferred rendering](http://www.hiagodesena.com/pbr-deferred-renderer.html)
+- [Visual Effects in Star Citizen](https://twvideo01.ubm-us.net/o1/vault/gdc2015/presentations/Brown_Alistair_VisualEffectsIn.pdf)
+- [Star Citizen | Render to Texture & Secondary Viewports](https://robertsspaceindustries.com/community/citizen-spotlight/8808-Star-Citizen-Render-To-Texture-amp-Secondary-Viewports)
+- [Secrets of CryENGINE 3 Graphics Technology](http://www.klayge.org/material/4_1/SSR/S2011_SecretsCryENGINE3Tech_0.pdf)
+- [Community post of Star Citizen graphics tech](https://www.reddit.com/r/starcitizen/comments/3ogi3o/im_an_tech_artist_in_the_industry_and_id_love_to/)
