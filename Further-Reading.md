@@ -9,6 +9,7 @@
 - [Gadot Engine](https://godotengine.org/article/godot-3-0-released)
 - [Xenko Engine](https://git.xenko.com/xenko/Xenko-Runtime/tree/master/sources/engine)
 - [Unreal Engine](https://github.com/EpicGames/UnrealEngine) (Request access [here](https://www.unrealengine.com/en-US/ue4-on-github))
+- [Lumberyard Docs](https://docs.aws.amazon.com/lumberyard/latest/userguide/lumberyard-intro.html)
 
 ### Organization
 - [Managing Conflict on Small Teams](https://www.youtube.com/watch?v=BZs-Ud94768)
