@@ -2,7 +2,7 @@ The graphics engine is currently built on top of DirectX 12 via [Sharp DX](https
 
 ## Rendering
 
-**Standard Procedure**
+**[[Rendering Pipeline]]**
 1. Update & query spatial index
 1. Visibility culling with frustum
 1. Extract renderables from visible set
