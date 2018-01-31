@@ -5,5 +5,10 @@
 - [Magic: the Gathering: Twenty Years, Twenty Lessons Learned](https://www.youtube.com/watch?v=QHHg99hwQGY)
 - [Building Worlds in No Man's Sky Using Math(s)](https://www.youtube.com/watch?v=C9RyEiEzMiU)
 
+### Previous Works
+- [Gadot Engine](https://godotengine.org/article/godot-3-0-released)
+- [Xenko Engine](https://git.xenko.com/xenko/Xenko-Runtime/tree/master/sources/engine)
+- [Unreal Engine](https://github.com/EpicGames/UnrealEngine) (Request access [here](https://www.unrealengine.com/en-US/ue4-on-github))
+
 ### Organization
 - [Managing Conflict on Small Teams](https://www.youtube.com/watch?v=BZs-Ud94768)
