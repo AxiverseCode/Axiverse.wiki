@@ -5,6 +5,13 @@ The engine uses a fixed function pipeline in the engine code. While this can be 
 1. We render the same geometry using forward lighting using potentially custom shaders.
 1. We render shadow contributions from multiple stages (deferred shadowing).
 1. We render translucent objects in a back to front order.
+1. Apply screen space effects.
 1. We render overlays to off screen buffers.
 1. We composite UI and overlays onto the final scene.
 1. Present.
+
+In CryEngine, there are 9 GBuffers as seen [here](http://docs.cryengine.com/display/SDKDOC2/Physically+Based+Shading+-+Debugging). Shaders are used to render to the GBuffers from a specific format (parallax, etc). And then shaders are used to do forward rendering of translucent effects. Potentially different shaders can be utilized to render different types of light sources, but they're relatively similar.
+
+Rendering planets may require special shaders and we would have to figure out how we would want to approach that.
+
+## References
