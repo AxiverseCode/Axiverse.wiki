@@ -15,3 +15,5 @@ In CryEngine, there are 9 GBuffers as seen [here](http://docs.cryengine.com/disp
 Rendering planets may require special shaders and we would have to figure out how we would want to approach that.
 
 ## References
+https://docs.aws.amazon.com/lumberyard/latest/userguide/graphics-concepts.html
+http://docs.cryengine.com/display/SDKDOC2/Physically+Based+Shading+-+Debugging
