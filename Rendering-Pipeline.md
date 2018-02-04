@@ -1,3 +1,5 @@
+Part of the [[Game Loop]]
+
 The engine uses a fixed function pipeline in the engine code. While this can be programmatically modified, the different stages are relative interlaced code wise and may take some work. The engine is utilizes mostly deferred rendering, but does forward rendering for transparencies, reflections and overlays.
 
 1. We render off-screen buffers like those for reflection and shadow maps.
