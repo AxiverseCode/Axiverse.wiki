@@ -2,6 +2,7 @@
 
 ### Basics
 - [[Home]]
+- [[Principles]]
 - [[Contributing]]
 - [[Axiverse Whitepaper]]
 - [[Design Rationale]]
