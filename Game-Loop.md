@@ -20,4 +20,6 @@ Deferred rendering has the following stages:
 
 - Opaque
 - Lighting
+- Shadow Contribution
 - Transparent
+- Screen Space Effects
