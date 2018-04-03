@@ -9,8 +9,12 @@ This repository hosts the code base for a space simulation multiplayer online ga
 ### Projects
 Learn more about specific namespaces and libraries, their design and goals.
 
-- [[Axiverse]]
+- [[Axiverse]] - Core library, injection, consumer-provider, flags.
 - [[Axiverse.Computing]]
-- [[Axiverse.Mathematics]]
-- [[Axiverse.Interface]]
-- [[Axiverse.Simulation]]
+- [[Axiverse.Market]] - Exchange order book, asset ownership, accounting.
+- [[Axiverse.Mathematics]] - Math libraries, spatial representations, logic structures.
+- [[Axiverse.Interface]] - Game engine.
+- [[Axiverse.Interface.Graphics]] - Graphics engine, rendering pipelines, abstraction later.
+- [[Axiverse.Physics]] - Physics engine, geometry, collision detection, constraint resolution.
+- [[Axiverse.Resources]] - Virtual file system, resource cache.
+- [[Axiverse.Simulation]] - Simulation engine, entity, component, model, system.
