@@ -1,5 +1,9 @@
 Part of the [[Game Loop]]
 
+- Shaders - hold the shader bytecode as well as the bindings which are present in the shader.
+- EffectInstances - combine a vertex declaration as well as pipeline state and actual cbuffers to hold the data.
+
+
 The engine uses a fixed function pipeline in the engine code. While this can be programmatically modified, the different stages are relative interlaced code wise and may take some work. The engine is utilizes mostly deferred rendering, but does forward rendering for transparencies, reflections and overlays.
 
 1. We render off-screen buffers like those for reflection and shadow maps.
