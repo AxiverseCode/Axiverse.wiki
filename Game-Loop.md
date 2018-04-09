@@ -1,5 +1,10 @@
 The game loop is designed as follows:
 
+- `Engine:Advance`
+    - `SceneSystem:Advance`
+        - `Compositor:Advance`
+            - `Renderer:Advance`
+
 - `Game:Advance`
     - `GameSystem[i]:Update` - Updates each game system.
         - `SceneSystem:Update` - The scene system updates.
