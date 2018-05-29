@@ -13,8 +13,11 @@ Learn more about specific namespaces and libraries, their design and goals.
 - [[Axiverse.Computing]]
 - [[Axiverse.Market]] - Exchange order book, asset ownership, accounting.
 - [[Axiverse.Mathematics]] - Math libraries, spatial representations, logic structures.
-- [[Axiverse.Interface]] - Game engine.
-- [[Axiverse.Interface.Graphics]] - Graphics engine, rendering pipelines, abstraction later.
 - [[Axiverse.Physics]] - Physics engine, geometry, collision detection, constraint resolution.
 - [[Axiverse.Resources]] - Virtual file system, resource cache.
 - [[Axiverse.Simulation]] - Simulation engine, entity, component, model, system.
+
+### Client Projects
+- [[Axiverse.Interface]] - Game engine.
+- [[Axiverse.Interface.Assets]] - Asset loading and management. Built on top of [[Axiverse.Resources]]
+- [[Axiverse.Interface.Graphics]] - Graphics engine, rendering pipelines, abstraction later.
