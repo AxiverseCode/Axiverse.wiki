@@ -6,6 +6,11 @@ This repository hosts the code base for a space simulation multiplayer online ga
 - [[Code Style]] - The coding styles to encourage uniform and more readable code.
 - [[FAQ]]
 
+### Goals
+- Simulation of a virtual universe that we can interact with.
+- Interface to interact with this virtual universe.
+- Interface with the software controlling the simulation and all the supporting system.
+
 ### Projects
 Learn more about specific namespaces and libraries, their design and goals.
 
@@ -20,4 +25,4 @@ Learn more about specific namespaces and libraries, their design and goals.
 ### Client Projects
 - [[Axiverse.Interface]] - Game engine.
 - [[Axiverse.Interface.Assets]] - Asset loading and management. Built on top of [[Axiverse.Resources]]
-- [[Axiverse.Interface.Graphics]] - Graphics engine, rendering pipelines, abstraction later.
+- [[Axiverse.Interface.Graphics]] - Graphics engine, rendering pipelines, abstraction later.contro
